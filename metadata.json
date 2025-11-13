@@ -1,0 +1,5 @@
+{
+  "name": "Ganaretor Studio AI",
+  "description": "An AI-powered application to generate and edit stunning images from text prompts using Google's Gemini API. Features Imagen for high-quality image creation, a style selector, and advanced editing tools.",
+  "requestFramePermissions": []
+}
